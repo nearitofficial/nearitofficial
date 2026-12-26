@@ -319,20 +319,16 @@ contact:
 ### 📊 GitHub Activity & Statistics
 
 <div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=nearitofficial&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="175" alt="GitHub Stats" />
-      </td>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nearitofficial&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="175" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nearitofficial&theme=tokyonight" width="700" alt="Vikash Dangi GitHub Profile Summary & Contributions" />
 
   <br/>
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nearitofficial&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nearitofficial&theme=tokyonight" width="346" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nearitofficial&theme=tokyonight&utcOffset=5.5" width="346" alt="Productive Time (IST)" />
+
+  <br/>
+
+  <img src="https://streak-stats.demolab.com?user=nearitofficial&theme=tokyonight&hide_border=true" width="495" alt="GitHub Streak" />
 </div>
 
 ---
