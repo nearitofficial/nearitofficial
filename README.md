@@ -49,7 +49,7 @@ contact:
 - 🚀 **Full-Stack, Mobile & Systems Builder** architecting, deploying, and maintaining production web platforms, cross-platform Flutter apps, and enterprise operational software across transit telemetry, fintech, healthcare, clean energy, and consumer SaaS.
 - 🔄 **Workflow & AI Automation Architect** running **[n8n.agoozy.com](https://n8n.agoozy.com)** and **[agency.nearit.in](https://agency.nearit.in)** to connect LLM agents, webhooks, WhatsApp Business API, and autonomous CRM pipelines.
 - 🐳 **Self-Hosted Cloud & DevOps** experienced in containerized PostgreSQL architectures, multi-stage Docker deployments, reverse proxies (Traefik/Nginx/Caddy), and zero-downtime release pipelines.
-- 🔒 **Portfolio Note:** Public repositories on this profile provide project documentation, architecture summaries, and live platform links while keeping proprietary client & production source code private.
+- 🔒 **Repository Visibility:** Core open-source projects like **[NEARIT (`nearit-indian-railways-radar`)](https://github.com/nearitofficial/nearit-indian-railways-radar)** are publicly open-sourced under the MIT License, while commercial client repositories provide architecture & documentation showcases keeping proprietary source code private.
 
 ---
 
@@ -61,7 +61,7 @@ contact:
       <h3 align="center">🚆 <a href="https://nearit.in">NEARIT — Near Indian Track</a></h3>
       <p align="center">
         <a href="https://nearit.in"><img src="https://img.shields.io/badge/Live-nearit.in-0052CC?style=flat-square&logo=google-chrome&logoColor=white" /></a>
-        <a href="https://github.com/nearitofficial/nearit-indian-railways-radar"><img src="https://img.shields.io/badge/Overview-Repo-181717?style=flat-square&logo=github" /></a>
+        <a href="https://github.com/nearitofficial/nearit-indian-railways-radar"><img src="https://img.shields.io/badge/Open_Source-MIT-10B981?style=flat-square&logo=github" /></a>
         <img src="https://img.shields.io/badge/PWA%20%2B%20Flutter-Python-02569B?style=flat-square&logo=flutter&logoColor=white" />
       </p>
       <p><b>Live Indian Railways GPS Train Radar & Track Telemetry</b></p>
