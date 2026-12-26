@@ -7,7 +7,7 @@
   [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D2FF&center=true&vCenter=true&width=820&lines=Full-Stack%2C+Mobile+%26+AI+Architect+%7C+Next.js%2C+React%2C+Flutter%2C+NestJS+%26+Python;NEARIT+Live+Indian+Railways+GPS+Radar+%7C+nearit.in;Haldi+Card+Digital+Wedding+Platform+%7C+haldicard.com;Samiti+NearIt+Bilingual+SHG+Fintech+App+%26+Shree+Clinic+Monorepo;Enterprise+ITAM+%26+Clean+Energy+ERP+%7C+9apenergy.cloud;AI+Agent+%26+Workflow+Orchestration+%7C+n8n.agoozy.com+%26+agency.nearit.in)](https://git.io/typing-svg)
 
   <p align="center">
-    <a href="mailto:ag00zy1@gmail.com"><img src="https://img.shields.io/badge/Email-ag00zy1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="mailto:agoozy1@gmail.com"><img src="https://img.shields.io/badge/Email-agoozy1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://nearit.in" target="_blank"><img src="https://img.shields.io/badge/NEARIT-nearit.in-0052CC?style=for-the-badge&logo=google-chrome&logoColor=white" alt="nearit.in" /></a>
     <a href="https://haldicard.com" target="_blank"><img src="https://img.shields.io/badge/Haldi_Card-haldicard.com-BE123C?style=for-the-badge&logo=sparkles&logoColor=white" alt="haldicard.com" /></a>
     <a href="https://agency.nearit.in" target="_blank"><img src="https://img.shields.io/badge/Agency-agency.nearit.in-5B6DFF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="agency.nearit.in" /></a>
@@ -38,7 +38,12 @@ core_stack:
   - Flutter & Dart (Riverpod, GoRouter, Bilingual i18n)
   - Node.js, NestJS, Express, Python, PostgreSQL, Prisma, Socket.IO
   - Docker, Traefik, Nginx, Caddy, Coolify, n8n & AI Agent Pipelines
-contact: ag00zy1@gmail.com
+contact:
+  email: agoozy1@gmail.com
+  nearit_support: support@nearit.in
+  haldicard_support: support@haldicard.com
+  location: India
+  github: https://github.com/nearitofficial
 ```
 
 - 🚀 **Full-Stack, Mobile & Systems Builder** architecting, deploying, and maintaining production web platforms, cross-platform Flutter apps, and enterprise operational software across transit telemetry, fintech, healthcare, clean energy, and consumer SaaS.
@@ -332,11 +337,40 @@ contact: ag00zy1@gmail.com
 
 ---
 
-### 📫 Connect with Vikash Dangi
+### 📫 Contact & Official Ecosystem Directory
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>✉️ Direct &amp; Brand Contact</h4>
+      <ul>
+        <li><b>Personal / Engineering:</b> <a href="mailto:agoozy1@gmail.com">agoozy1@gmail.com</a></li>
+        <li><b>Nearit &amp; Nearit Agency:</b> <a href="mailto:support@nearit.in">support@nearit.in</a></li>
+        <li><b>Haldi Card Support:</b> <a href="mailto:support@haldicard.com">support@haldicard.com</a></li>
+        <li><b>GitHub:</b> <a href="https://github.com/nearitofficial">@nearitofficial</a></li>
+        <li><b>Location:</b> India (Available for remote &amp; global collaboration)</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌐 Live Platforms &amp; Channels</h4>
+      <ul>
+        <li><a href="https://nearit.in"><b>nearit.in</b></a> — NEARIT Live Indian Railways GPS Radar</li>
+        <li><a href="https://haldicard.com"><b>haldicard.com</b></a> — Haldi Card (<a href="https://www.youtube.com/@haldicard">YouTube</a> · <a href="https://www.instagram.com/haldicard">Instagram</a>)</li>
+        <li><a href="https://agency.nearit.in"><b>agency.nearit.in</b></a> — Nearit Agency (Web, Apps &amp; AI Agents)</li>
+        <li><a href="https://agoozy.com"><b>agoozy.com</b></a> &amp; <a href="https://n8n.agoozy.com"><b>n8n.agoozy.com</b></a> — Agoozy Studio &amp; Automation</li>
+        <li><a href="https://9apenergy.cloud"><b>9apenergy.cloud</b></a> · <a href="https://www.radiumhouse.com"><b>radiumhouse.com</b></a> · <a href="https://serajlatheheavyworks.in"><b>serajlatheheavyworks.in</b></a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="mailto:ag00zy1@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-ag00zy1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  <a href="mailto:agoozy1@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-agoozy1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  &nbsp;
+  <a href="mailto:support@nearit.in">
+    <img src="https://img.shields.io/badge/Nearit-support%40nearit.in-0052CC?style=for-the-badge&logo=maildotru&logoColor=white" alt="Nearit Email" />
   </a>
   &nbsp;
   <a href="https://nearit.in" target="_blank">
