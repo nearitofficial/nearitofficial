@@ -9,7 +9,7 @@
   <p align="center">
     <a href="mailto:agoozy1@gmail.com"><img src="https://img.shields.io/badge/Email-agoozy1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://nearit.in" target="_blank"><img src="https://img.shields.io/badge/NEARIT-nearit.in-0052CC?style=for-the-badge&logo=google-chrome&logoColor=white" alt="nearit.in" /></a>
-    <a href="https://haldicard.com" target="_blank"><img src="https://img.shields.io/badge/Haldi_Card-haldicard.com-BE123C?style=for-the-badge&logo=sparkles&logoColor=white" alt="haldicard.com" /></a>
+    <a href="https://haldicard.com" target="_blank"><img src="https://img.shields.io/badge/Haldi_Card-haldicard.com-BE123C?style=for-the-badge&logo=google-chrome&logoColor=white" alt="haldicard.com" /></a>
     <a href="https://agency.nearit.in" target="_blank"><img src="https://img.shields.io/badge/Agency-agency.nearit.in-5B6DFF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="agency.nearit.in" /></a>
     <a href="https://agoozy.com" target="_blank"><img src="https://img.shields.io/badge/Studio-agoozy.com-0070F3?style=for-the-badge&logo=google-chrome&logoColor=white" alt="agoozy.com" /></a>
     <a href="https://github.com/nearitofficial"><img src="https://img.shields.io/badge/GitHub-nearitofficial-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -333,7 +333,7 @@ contact:
 
 ---
 
-### 📫 Contact & Official Ecosystem Directory
+### 📫 Connect with Vikash Dangi
 
 <table>
   <tr>
@@ -344,16 +344,16 @@ contact:
         <li><b>Nearit &amp; Nearit Agency:</b> <a href="mailto:support@nearit.in">support@nearit.in</a></li>
         <li><b>Haldi Card Support:</b> <a href="mailto:support@haldicard.com">support@haldicard.com</a></li>
         <li><b>GitHub:</b> <a href="https://github.com/nearitofficial">@nearitofficial</a></li>
-        <li><b>Location:</b> India (Available for remote &amp; global collaboration)</li>
+        <li><b>Location:</b> India (Open to remote &amp; global collaboration)</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>🌐 Live Platforms &amp; Channels</h4>
+      <h4>🌐 Live Platforms &amp; Official Channels</h4>
       <ul>
         <li><a href="https://nearit.in"><b>nearit.in</b></a> — NEARIT Live Indian Railways GPS Radar</li>
         <li><a href="https://haldicard.com"><b>haldicard.com</b></a> — Haldi Card (<a href="https://www.youtube.com/@haldicard">YouTube</a> · <a href="https://www.instagram.com/haldicard">Instagram</a>)</li>
         <li><a href="https://agency.nearit.in"><b>agency.nearit.in</b></a> — Nearit Agency (Web, Apps &amp; AI Agents)</li>
-        <li><a href="https://agoozy.com"><b>agoozy.com</b></a> &amp; <a href="https://n8n.agoozy.com"><b>n8n.agoozy.com</b></a> — Agoozy Studio &amp; Automation</li>
+        <li><a href="https://agoozy.com"><b>agoozy.com</b></a> &amp; <a href="https://n8n.agoozy.com"><b>n8n.agoozy.com</b></a> — Agoozy Studio &amp; n8n Automation</li>
         <li><a href="https://9apenergy.cloud"><b>9apenergy.cloud</b></a> · <a href="https://www.radiumhouse.com"><b>radiumhouse.com</b></a> · <a href="https://serajlatheheavyworks.in"><b>serajlatheheavyworks.in</b></a></li>
       </ul>
     </td>
@@ -361,29 +361,31 @@ contact:
 </table>
 
 <p align="center">
-  <a href="mailto:agoozy1@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-agoozy1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+  <a href="mailto:agoozy1@gmail.com"><img src="https://img.shields.io/badge/Gmail-agoozy1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   &nbsp;
-  <a href="mailto:support@nearit.in">
-    <img src="https://img.shields.io/badge/Nearit-support%40nearit.in-0052CC?style=for-the-badge&logo=maildotru&logoColor=white" alt="Nearit Email" />
-  </a>
+  <a href="mailto:support@nearit.in"><img src="https://img.shields.io/badge/Nearit-support%40nearit.in-0052CC?style=for-the-badge&logo=maildotru&logoColor=white" alt="Nearit Email" /></a>
   &nbsp;
-  <a href="https://nearit.in" target="_blank">
-    <img src="https://img.shields.io/badge/NEARIT-nearit.in-0052CC?style=for-the-badge&logo=google-chrome&logoColor=white" alt="nearit.in" />
-  </a>
+  <a href="mailto:support@haldicard.com"><img src="https://img.shields.io/badge/Haldi_Card-support%40haldicard.com-BE123C?style=for-the-badge&logo=gmail&logoColor=white" alt="Haldi Card Email" /></a>
   &nbsp;
-  <a href="https://haldicard.com" target="_blank">
-    <img src="https://img.shields.io/badge/Haldi_Card-haldicard.com-BE123C?style=for-the-badge&logo=sparkles&logoColor=white" alt="haldicard.com" />
-  </a>
+  <a href="https://github.com/nearitofficial"><img src="https://img.shields.io/badge/GitHub-nearitofficial-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+<p align="center">
+  <a href="https://nearit.in" target="_blank"><img src="https://img.shields.io/badge/NEARIT-nearit.in-0052CC?style=for-the-badge&logo=google-chrome&logoColor=white" alt="nearit.in" /></a>
   &nbsp;
-  <a href="https://agency.nearit.in" target="_blank">
-    <img src="https://img.shields.io/badge/Agency-agency.nearit.in-5B6DFF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="agency.nearit.in" />
-  </a>
+  <a href="https://haldicard.com" target="_blank"><img src="https://img.shields.io/badge/Haldi_Card-haldicard.com-BE123C?style=for-the-badge&logo=google-chrome&logoColor=white" alt="haldicard.com" /></a>
   &nbsp;
-  <a href="https://agoozy.com" target="_blank">
-    <img src="https://img.shields.io/badge/Studio-agoozy.com-0070F3?style=for-the-badge&logo=google-chrome&logoColor=white" alt="agoozy.com" />
-  </a>
+  <a href="https://agency.nearit.in" target="_blank"><img src="https://img.shields.io/badge/Agency-agency.nearit.in-5B6DFF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="agency.nearit.in" /></a>
+  &nbsp;
+  <a href="https://agoozy.com" target="_blank"><img src="https://img.shields.io/badge/Agoozy-agoozy.com-0070F3?style=for-the-badge&logo=google-chrome&logoColor=white" alt="agoozy.com" /></a>
+  &nbsp;
+  <a href="https://n8n.agoozy.com" target="_blank"><img src="https://img.shields.io/badge/n8n-n8n.agoozy.com-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n.agoozy.com" /></a>
+  &nbsp;
+  <a href="https://9apenergy.cloud" target="_blank"><img src="https://img.shields.io/badge/9AP_Energy-9apenergy.cloud-00C853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="9apenergy.cloud" /></a>
+  &nbsp;
+  <a href="https://www.radiumhouse.com" target="_blank"><img src="https://img.shields.io/badge/Radium_House-radiumhouse.com-F59E0B?style=for-the-badge&logo=google-chrome&logoColor=white" alt="radiumhouse.com" /></a>
+  &nbsp;
+  <a href="https://serajlatheheavyworks.in" target="_blank"><img src="https://img.shields.io/badge/Seraj_Lathe-serajlatheheavyworks.in-F97316?style=for-the-badge&logo=google-chrome&logoColor=white" alt="serajlatheheavyworks.in" /></a>
 </p>
 
 <div align="center">
